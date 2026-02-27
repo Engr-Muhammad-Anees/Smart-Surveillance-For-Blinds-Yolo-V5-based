@@ -1,0 +1,9 @@
+# train and val data
+train: ../traindata/images/train/
+val: ../traindata/images/val/
+
+# number of classes
+nc: 4
+
+# class names
+names: ['door', 'road', 'stairs', 'switch']
